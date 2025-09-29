@@ -67,7 +67,7 @@ api.interceptors.response.use(
 );
 
 export default api;
-
+// upload to cloudinary 
 export const uploadImageToCloudinary = async (imageUri: string) => {
 	try {
 		if (!imageUri) {
